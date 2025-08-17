@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       .parent{
+        display:grid;
+        height: 700px;
+        width: 700px;
+        background-color: aliceblue;
+        justify-content: center;
+        align-content: center;
+        grid-template-columns: repeat(4,150px);
+        grid-template-rows: 70px 140px 210px 70px;
+        grid-gap: 10px;
+       } 
+       .parent>div{
+        display: flex;
+        justify-content:center;
+        
+        color: white;
+        font-size: large;
+        background-color: orangered;
+       }
+       .head{
+        grid-column: 1/5;
+       } 
+       .sbar{
+        grid-row: 2/4;
+        grid-column: 4/5;
+       } 
+       .content{
+        grid-column: 1/4;
+        grid-row: 3/4;
+       }
+       .foot{
+        grid-column: 1/5;
+       }
+    </style>
+</head>
+<body>
+    <div class="parent">
+    <div class="head">Header</div>
+    <div class="s1">Small box</div>
+    <div class="s2">Small box</div>
+    <div class="s3">Small box</div>
+    <div class="sbar">Sidebar</div>
+    <div class="content">Main content</div>
+    <div class="foot">Footer</div>
+   </div> 
+</body>
+</html>
